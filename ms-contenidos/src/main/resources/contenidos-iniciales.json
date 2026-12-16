@@ -350,5 +350,757 @@
         "desafio": "Menciona un cambio y una continuidad de la sociedad chilena durante el siglo XX."
       }
     ]
+  },
+  {
+    "clave": "Lenguaje_u1",
+    "asignatura": "Lenguaje",
+    "nombre": "Unidad 1: Literatura, creatividad y comprensión",
+    "orden": 1,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "Personajes y acontecimientos en cuentos",
+        "oa": "LE06 OA 04",
+        "explicacion": "Un cuento presenta personajes, un ambiente y una secuencia de acontecimientos. Para comprenderlo identifica qué ocurre, por qué sucede y cómo actúan los personajes.",
+        "ejemplo": "Si una niña pierde su cuaderno y vuelve a buscarlo, esa decisión permite reconocer una acción importante.",
+        "desafio": "Lee un cuento breve y escribe qué acción cambia la historia.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué ayuda a explicar las decisiones de un personaje?",
+          "alternativas": [
+            "Solo el número de páginas",
+            "Sus motivaciones y lo que ocurre en la historia",
+            "El tamaño de las letras"
+          ],
+          "correcta": 1,
+          "oa": "LE06 OA 04"
+        }
+      },
+      {
+        "titulo": "El lenguaje figurado",
+        "oa": "LE06 OA 04",
+        "explicacion": "Los autores usan expresiones que no siempre se interpretan literalmente. El lenguaje figurado permite comunicar emociones e ideas mediante comparaciones e imágenes.",
+        "ejemplo": "“Estaba en las nubes” puede indicar que alguien estaba distraído, no que volaba.",
+        "desafio": "Inventa una expresión figurada y explica su significado.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué significa “tenía un corazón de oro”?",
+          "alternativas": [
+            "Que su corazón era de metal",
+            "Que estaba enfermo",
+            "Que era una persona generosa"
+          ],
+          "correcta": 2,
+          "oa": "LE06 OA 04"
+        }
+      },
+      {
+        "titulo": "Escritura creativa de relatos",
+        "oa": "LE06 OA 13",
+        "explicacion": "Al escribir un relato, primero imagina personajes y un conflicto. Organiza un inicio, un desarrollo y un desenlace coherentes.",
+        "ejemplo": "Inicio: Paula oye un ruido; desarrollo: investiga; desenlace: descubre que era un gato.",
+        "desafio": "Escribe cinco líneas de un relato y revisa si tiene comienzo y final.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué parte presenta habitualmente a los personajes y el ambiente?",
+          "alternativas": [
+            "El inicio del relato",
+            "La bibliografía",
+            "La fecha de publicación"
+          ],
+          "correcta": 0,
+          "oa": "LE06 OA 13"
+        }
+      },
+      {
+        "titulo": "Estrategias para comprender lo leído",
+        "oa": "LE06 OA 02",
+        "explicacion": "Para comprender un texto podemos formular preguntas, releer los pasajes difíciles y resumir las ideas más importantes con nuestras palabras.",
+        "ejemplo": "Después de leer una página, resume en una oración qué ocurrió y comprueba el resumen con el texto.",
+        "desafio": "Escribe dos preguntas que podrías hacer sobre una lectura.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué estrategia ayuda cuando una parte del texto no se entiende?",
+          "alternativas": [
+            "Saltarse toda la lectura",
+            "Releerla y buscar pistas en el contexto",
+            "Responder sin mirar el texto"
+          ],
+          "correcta": 1,
+          "oa": "LE06 OA 02"
+        }
+      },
+      {
+        "titulo": "Palabras nuevas y claves del contexto",
+        "oa": "LE06 OA 12",
+        "explicacion": "El contexto de una palabra son las frases que la rodean. Sus pistas ayudan a deducir significados antes de consultar un diccionario.",
+        "ejemplo": "“El sendero era angosto; solo cabía una persona”. La segunda frase indica que angosto significa estrecho.",
+        "desafio": "Busca una palabra desconocida en un cuento y deduce su significado.",
+        "preguntaPractica": {
+          "enunciado": "En “el camino era angosto y solo pasaba una persona”, ¿qué significa angosto?",
+          "alternativas": [
+            "Muy iluminado",
+            "Peligroso por la lluvia",
+            "Estrecho"
+          ],
+          "correcta": 2,
+          "oa": "LE06 OA 12"
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Lenguaje_u4",
+    "asignatura": "Lenguaje",
+    "nombre": "Unidad 4: Investigación y expresión oral",
+    "orden": 4,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "Buscar información en fuentes confiables",
+        "oa": "LE06 OA 11",
+        "explicacion": "Investigar significa reunir información para responder una pregunta. Conviene comparar libros, páginas institucionales y otras fuentes, identificando su autor y fecha.",
+        "ejemplo": "Para investigar sobre volcanes consulta materiales científicos y compara los datos con un atlas.",
+        "desafio": "Escribe dos fuentes que consultarías para investigar un tema.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué fuente es más confiable para investigar un fenómeno natural?",
+          "alternativas": [
+            "Un mensaje anónimo sin referencias",
+            "Un sitio de una institución científica identificada",
+            "Un rumor sin comprobar"
+          ],
+          "correcta": 1,
+          "oa": "LE06 OA 11"
+        }
+      },
+      {
+        "titulo": "Distinguir hechos de opiniones",
+        "oa": "LE06 OA 07",
+        "explicacion": "Un hecho puede comprobarse mediante datos o evidencias. Una opinión expresa lo que alguien piensa o siente sobre un tema.",
+        "ejemplo": "“El libro tiene 120 páginas” es un hecho; “es el mejor libro” es una opinión.",
+        "desafio": "Redacta un hecho y una opinión sobre tu escuela.",
+        "preguntaPractica": {
+          "enunciado": "¿Cuál de estas oraciones expresa una opinión?",
+          "alternativas": [
+            "“La clase comienza a las ocho”",
+            "“La biblioteca tiene tres salas”",
+            "“Este es el mejor paisaje de Chile”"
+          ],
+          "correcta": 2,
+          "oa": "LE06 OA 07"
+        }
+      },
+      {
+        "titulo": "Tomar notas y resumir información",
+        "oa": "LE06 OA 02",
+        "explicacion": "Tomar notas permite registrar ideas esenciales sin copiar cada palabra. Un resumen reúne esas ideas manteniendo el sentido original.",
+        "ejemplo": "Después de leer sobre la fotosíntesis anota: luz, agua, dióxido de carbono y producción de azúcares.",
+        "desafio": "Resume un párrafo científico en dos oraciones.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué debe conservar un buen resumen?",
+          "alternativas": [
+            "Las ideas principales del texto",
+            "Todos los detalles menores",
+            "Solo las palabras difíciles"
+          ],
+          "correcta": 0,
+          "oa": "LE06 OA 02"
+        }
+      },
+      {
+        "titulo": "Organizar un texto de investigación",
+        "oa": "LE06 OA 17",
+        "explicacion": "Antes de escribir es importante definir el propósito y el destinatario. Después se ordenan las ideas en introducción, desarrollo y conclusión.",
+        "ejemplo": "Una investigación sobre reciclaje puede presentar el problema, explicar sus causas y proponer acciones.",
+        "desafio": "Haz un esquema con tres partes para una investigación sobre el agua.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué conviene hacer antes de escribir un informe?",
+          "alternativas": [
+            "Elegir palabras al azar",
+            "Ordenar las ideas según el propósito",
+            "Copiar el primer sitio encontrado"
+          ],
+          "correcta": 1,
+          "oa": "LE06 OA 17"
+        }
+      },
+      {
+        "titulo": "Exponer con claridad y apoyo visual",
+        "oa": "LE06 OA 29",
+        "explicacion": "En una exposición oral conviene hablar con volumen adecuado, ordenar las ideas, mirar al público y usar imágenes que apoyen el mensaje sin reemplazarlo.",
+        "ejemplo": "Para exponer sobre los planetas se pueden usar láminas y explicar sus características con palabras propias.",
+        "desafio": "Prepara una presentación oral de un minuto sobre un tema que te interese.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué ayuda a comunicar mejor una investigación?",
+          "alternativas": [
+            "Leer muy rápido sin detenerse",
+            "Dar la espalda a la audiencia",
+            "Explicar ideas ordenadas y apoyarlas con imágenes"
+          ],
+          "correcta": 2,
+          "oa": "LE06 OA 29"
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Matemática_u1",
+    "asignatura": "Matemática",
+    "nombre": "Unidad 1: Fracciones, decimales y porcentajes",
+    "orden": 1,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "Múltiplos, factores y números primos",
+        "oa": "MA06 OA 01",
+        "explicacion": "Un múltiplo se obtiene al multiplicar un número por un entero. Un factor divide exactamente a otro número. Un número primo tiene solo dos divisores positivos: uno y él mismo.",
+        "ejemplo": "Los factores de 12 incluyen 1, 2, 3, 4, 6 y 12.",
+        "desafio": "Escribe cinco múltiplos de 6 e identifica un número primo.",
+        "preguntaPractica": {
+          "enunciado": "¿Cuál es un factor de 18?",
+          "alternativas": [
+            "5",
+            "6",
+            "7"
+          ],
+          "correcta": 1,
+          "oa": "MA06 OA 01"
+        }
+      },
+      {
+        "titulo": "Razones y comparaciones",
+        "oa": "MA06 OA 03",
+        "explicacion": "Una razón compara dos cantidades mediante una división o una relación como 2 a 3. Es importante mantener el orden de las cantidades comparadas.",
+        "ejemplo": "Si hay 2 manzanas por cada 3 peras, la razón manzanas:peras es 2:3.",
+        "desafio": "Escribe la razón entre lápices azules y rojos en tu estuche.",
+        "preguntaPractica": {
+          "enunciado": "Si hay 4 gatos y 2 perros, ¿cuál es la razón gatos:perros?",
+          "alternativas": [
+            "2:4",
+            "4:6",
+            "4:2"
+          ],
+          "correcta": 2,
+          "oa": "MA06 OA 03"
+        }
+      },
+      {
+        "titulo": "Porcentajes cotidianos",
+        "oa": "MA06 OA 04",
+        "explicacion": "Un porcentaje expresa una parte de cada cien. El 25 % representa 25 de cada 100, que equivale a un cuarto del total.",
+        "ejemplo": "El 50 % de 20 estudiantes es 10 estudiantes.",
+        "desafio": "Calcula el 10 % de 50 y explica tu procedimiento.",
+        "preguntaPractica": {
+          "enunciado": "¿Cuánto es el 25 % de 100?",
+          "alternativas": [
+            "25",
+            "50",
+            "75"
+          ],
+          "correcta": 0,
+          "oa": "MA06 OA 04"
+        }
+      },
+      {
+        "titulo": "Fracciones equivalentes y números mixtos",
+        "oa": "MA06 OA 05",
+        "explicacion": "Dos fracciones son equivalentes cuando representan la misma cantidad. Un número mixto combina una parte entera con una fracción.",
+        "ejemplo": "1/2 equivale a 2/4; el número mixto 1 1/2 equivale a 3/2.",
+        "desafio": "Representa 3/4 con un dibujo y escribe una fracción equivalente.",
+        "preguntaPractica": {
+          "enunciado": "¿Cuál fracción es equivalente a 1/2?",
+          "alternativas": [
+            "1/3",
+            "2/4",
+            "3/5"
+          ],
+          "correcta": 1,
+          "oa": "MA06 OA 05"
+        }
+      },
+      {
+        "titulo": "Cálculos con números decimales",
+        "oa": "MA06 OA 07",
+        "explicacion": "Para multiplicar decimales se puede usar el valor posicional y después verificar el resultado. Las operaciones con medidas y dinero son buenos ejemplos.",
+        "ejemplo": "2,5 × 4 = 10; cuatro objetos de 2,5 metros suman 10 metros.",
+        "desafio": "Calcula cuánto cuestan tres objetos de $1,5 cada uno, en unidades de mil pesos.",
+        "preguntaPractica": {
+          "enunciado": "¿Cuánto es 1,5 × 4?",
+          "alternativas": [
+            "5",
+            "1,9",
+            "6"
+          ],
+          "correcta": 2,
+          "oa": "MA06 OA 07"
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Matemática_u2",
+    "asignatura": "Matemática",
+    "nombre": "Unidad 2: Patrones, variables y ecuaciones",
+    "orden": 2,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "Patrones numéricos",
+        "oa": "MA06 OA 09",
+        "explicacion": "Un patrón es una regla que se repite. Para continuar una secuencia observa cuánto aumenta o disminuye entre sus términos.",
+        "ejemplo": "En 3, 6, 9, 12 se suma 3 cada vez; el siguiente término es 15.",
+        "desafio": "Inventa un patrón creciente de cinco números y explica su regla.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué número sigue en 5, 10, 15, 20?",
+          "alternativas": [
+            "21",
+            "30",
+            "25"
+          ],
+          "correcta": 2,
+          "oa": "MA06 OA 09"
+        }
+      },
+      {
+        "titulo": "Tablas de valores",
+        "oa": "MA06 OA 09",
+        "explicacion": "Una tabla muestra cómo se relacionan dos cantidades. Podemos encontrar una regla para calcular el valor que falta.",
+        "ejemplo": "Si cada cuaderno cuesta $2, entonces 1 cuaderno cuesta $2 y 3 cuadernos cuestan $6.",
+        "desafio": "Completa una tabla para la regla “multiplicar por 4”.",
+        "preguntaPractica": {
+          "enunciado": "En una tabla cuya regla es multiplicar por 3, ¿cuál es la salida para 4?",
+          "alternativas": [
+            "12",
+            "7",
+            "1"
+          ],
+          "correcta": 0,
+          "oa": "MA06 OA 09"
+        }
+      },
+      {
+        "titulo": "Variables en expresiones",
+        "oa": "MA06 OA 10",
+        "explicacion": "Una variable es una letra que representa un número. Con ella podemos escribir reglas de manera general y sustituir valores para obtener resultados.",
+        "ejemplo": "La expresión n + 5 vale 12 cuando n vale 7.",
+        "desafio": "Escribe una expresión que represente el doble de un número.",
+        "preguntaPractica": {
+          "enunciado": "Si x = 4, ¿cuánto vale x + 6?",
+          "alternativas": [
+            "24",
+            "10",
+            "2"
+          ],
+          "correcta": 1,
+          "oa": "MA06 OA 10"
+        }
+      },
+      {
+        "titulo": "Ecuaciones de primer grado",
+        "oa": "MA06 OA 11",
+        "explicacion": "Una ecuación es una igualdad con un valor desconocido. Resolverla consiste en encontrar el número que hace verdadera la igualdad.",
+        "ejemplo": "Para resolver x + 4 = 11, restamos 4 a ambos lados y obtenemos x = 7.",
+        "desafio": "Resuelve y comprueba la ecuación y + 3 = 12.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué valor de x cumple x + 5 = 13?",
+          "alternativas": [
+            "18",
+            "5",
+            "8"
+          ],
+          "correcta": 2,
+          "oa": "MA06 OA 11"
+        }
+      },
+      {
+        "titulo": "Comprobar soluciones",
+        "oa": "MA06 OA 11",
+        "explicacion": "Después de resolver una ecuación, se sustituye el valor encontrado y se comprueba que los dos lados de la igualdad resulten iguales.",
+        "ejemplo": "Si x = 6 en 2x = 12, entonces 2 × 6 = 12 y la solución es correcta.",
+        "desafio": "Resuelve 3x = 15 y comprueba reemplazando el valor.",
+        "preguntaPractica": {
+          "enunciado": "¿Cuál valor satisface 3x = 18?",
+          "alternativas": [
+            "6",
+            "9",
+            "15"
+          ],
+          "correcta": 0,
+          "oa": "MA06 OA 11"
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Ciencias_u1",
+    "asignatura": "Ciencias",
+    "nombre": "Unidad 1: Seres vivos y suelo",
+    "orden": 1,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "Capas externas de la Tierra",
+        "oa": "CN06 OA 16",
+        "explicacion": "La atmósfera es la capa de gases; la hidrósfera comprende el agua; y la litósfera corresponde a la parte sólida externa de la Tierra. Todas se relacionan con la vida.",
+        "ejemplo": "Una planta necesita aire de la atmósfera, agua de la hidrósfera y nutrientes del suelo.",
+        "desafio": "Elabora un dibujo que muestre las tres capas y cómo ayudan a un ser vivo.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué capa comprende el agua del planeta?",
+          "alternativas": [
+            "La atmósfera",
+            "La hidrósfera",
+            "El núcleo interno"
+          ],
+          "correcta": 1,
+          "oa": "CN06 OA 16"
+        }
+      },
+      {
+        "titulo": "Formación y propiedades del suelo",
+        "oa": "CN06 OA 17",
+        "explicacion": "El suelo se forma lentamente por la transformación de rocas y acumulación de materia orgánica. Puede variar en textura, color y capacidad para retener agua.",
+        "ejemplo": "Un suelo con abundante arena suele dejar pasar el agua más rápidamente que uno rico en arcilla.",
+        "desafio": "Compara dos muestras de suelo observando su textura, sin probarlas.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué componente contribuye a la formación del suelo?",
+          "alternativas": [
+            "Solo aire caliente",
+            "Únicamente plástico",
+            "Fragmentos de roca y materia orgánica"
+          ],
+          "correcta": 2,
+          "oa": "CN06 OA 17"
+        }
+      },
+      {
+        "titulo": "Erosión y cuidado del territorio",
+        "oa": "CN06 OA 18",
+        "explicacion": "La erosión es el desgaste y transporte del suelo por agua, viento u otras acciones. La pérdida de vegetación puede aumentar este problema.",
+        "ejemplo": "Cuando una ladera queda sin plantas, la lluvia puede arrastrar con mayor facilidad la tierra superficial.",
+        "desafio": "Escribe una acción para disminuir la erosión en un jardín.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué ayuda a disminuir la erosión?",
+          "alternativas": [
+            "Conservar la vegetación",
+            "Quitar todas las raíces",
+            "Dejar el suelo siempre descubierto"
+          ],
+          "correcta": 0,
+          "oa": "CN06 OA 18"
+        }
+      },
+      {
+        "titulo": "Fotosíntesis y necesidades de las plantas",
+        "oa": "CN06 OA 01",
+        "explicacion": "En la fotosíntesis, las plantas usan luz, agua y dióxido de carbono para producir azúcares y liberar oxígeno. Este proceso sostiene gran parte de las redes alimentarias.",
+        "ejemplo": "Una planta que recibe suficiente luz y agua puede fabricar el alimento que necesita para crecer.",
+        "desafio": "Dibuja los elementos que entran y salen en la fotosíntesis.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué fuente de energía utilizan las plantas en la fotosíntesis?",
+          "alternativas": [
+            "El sonido",
+            "La luz",
+            "La electricidad de un enchufe"
+          ],
+          "correcta": 1,
+          "oa": "CN06 OA 01"
+        }
+      },
+      {
+        "titulo": "Cadenas y redes alimentarias",
+        "oa": "CN06 OA 02",
+        "explicacion": "Una cadena alimentaria muestra el paso de energía entre organismos. Las plantas son productoras y los animales pueden ser consumidores; una red conecta varias cadenas.",
+        "ejemplo": "Pasto → saltamontes → rana → serpiente. La energía se transfiere cuando un organismo se alimenta de otro.",
+        "desafio": "Dibuja una cadena alimentaria de cuatro eslabones y marca al productor.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué organismo es productor en la cadena pasto → conejo → zorro?",
+          "alternativas": [
+            "El conejo",
+            "El zorro",
+            "El pasto"
+          ],
+          "correcta": 2,
+          "oa": "CN06 OA 02"
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Ciencias_u2",
+    "asignatura": "Ciencias",
+    "nombre": "Unidad 2: Pubertad y vida saludable",
+    "orden": 2,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "El sistema reproductor humano",
+        "oa": "CN06 OA 04",
+        "explicacion": "El sistema reproductor incluye órganos con funciones relacionadas con la reproducción humana. Estudiarlos permite conocer nuestro cuerpo desde una perspectiva científica y respetuosa.",
+        "ejemplo": "Los ovarios producen células reproductoras llamadas óvulos y los testículos producen espermatozoides.",
+        "desafio": "Identifica en un esquema educativo las principales estructuras del sistema reproductor.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué estructuras producen óvulos?",
+          "alternativas": [
+            "Los pulmones",
+            "Los riñones",
+            "Los ovarios"
+          ],
+          "correcta": 2,
+          "oa": "CN06 OA 04"
+        }
+      },
+      {
+        "titulo": "Cambios durante la pubertad",
+        "oa": "CN06 OA 05",
+        "explicacion": "La pubertad es una etapa del desarrollo en la que aparecen cambios físicos y emocionales. Cada persona puede experimentar estos cambios a un ritmo distinto.",
+        "ejemplo": "El aumento de estatura y algunos cambios en la voz pueden ocurrir durante la pubertad.",
+        "desafio": "Escribe una forma respetuosa de apoyar a alguien que vive cambios en esta etapa.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué afirmación sobre la pubertad es correcta?",
+          "alternativas": [
+            "Los cambios ocurren a ritmos diferentes",
+            "Todos cambian exactamente el mismo día",
+            "No hay cambios emocionales"
+          ],
+          "correcta": 0,
+          "oa": "CN06 OA 05"
+        }
+      },
+      {
+        "titulo": "Higiene y autocuidado",
+        "oa": "CN06 OA 06",
+        "explicacion": "Durante la pubertad es importante mantener hábitos de higiene, descansar y cuidar el cuerpo. El autocuidado ayuda al bienestar personal y la convivencia.",
+        "ejemplo": "Lavarse las manos, ducharse cuando corresponde y usar ropa limpia son hábitos cotidianos de higiene.",
+        "desafio": "Anota tres hábitos de higiene que practicas cada semana.",
+        "preguntaPractica": {
+          "enunciado": "¿Cuál es un hábito de autocuidado saludable?",
+          "alternativas": [
+            "Dejar de dormir varias noches",
+            "Mantener una higiene corporal adecuada",
+            "Compartir objetos de higiene personal"
+          ],
+          "correcta": 1,
+          "oa": "CN06 OA 06"
+        }
+      },
+      {
+        "titulo": "Actividad física y bienestar",
+        "oa": "CN06 OA 06",
+        "explicacion": "La actividad física regular favorece la salud y el bienestar. Caminar, bailar, jugar y practicar deportes son distintas maneras de mover el cuerpo.",
+        "ejemplo": "Salir a caminar, andar en bicicleta con protección y realizar juegos activos ayudan a mantenerse en movimiento.",
+        "desafio": "Diseña una rutina semanal con actividades físicas que disfrutes.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué beneficio puede aportar la actividad física regular?",
+          "alternativas": [
+            "Eliminar la necesidad de dormir",
+            "Evitar beber agua",
+            "Favorecer el bienestar y la salud"
+          ],
+          "correcta": 2,
+          "oa": "CN06 OA 06"
+        }
+      },
+      {
+        "titulo": "Prevención del consumo de sustancias",
+        "oa": "CN06 OA 07",
+        "explicacion": "El tabaco, el alcohol y otras drogas pueden provocar daños al organismo. La información confiable y pedir ayuda a adultos responsables permiten tomar decisiones de autocuidado.",
+        "ejemplo": "Si alguien ofrece una sustancia desconocida, es adecuado rechazarla y hablar con un adulto de confianza.",
+        "desafio": "Escribe a qué adulto de confianza podrías acudir ante una situación de riesgo.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué decisión ayuda a proteger la salud frente a una sustancia desconocida?",
+          "alternativas": [
+            "Rechazarla y pedir orientación a un adulto de confianza",
+            "Consumirla para averiguar qué hace",
+            "Compartirla con otras personas"
+          ],
+          "correcta": 0,
+          "oa": "CN06 OA 07"
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Historia_u1",
+    "asignatura": "Historia",
+    "nombre": "Unidad 1: Constitución y organización política de Chile",
+    "orden": 1,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "Chile como república democrática",
+        "oa": "HI06 OA 15",
+        "explicacion": "Chile es una república democrática con instituciones, leyes y autoridades. La participación ciudadana y la división de poderes son características relevantes del sistema.",
+        "ejemplo": "Las personas participan en elecciones para escoger representantes que toman decisiones públicas.",
+        "desafio": "Explica con tus palabras qué significa participar responsablemente en una democracia.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué característica corresponde a una república democrática?",
+          "alternativas": [
+            "Que una sola persona concentre todos los poderes",
+            "La elección periódica de representantes",
+            "Que no existan leyes"
+          ],
+          "correcta": 1,
+          "oa": "HI06 OA 15"
+        }
+      },
+      {
+        "titulo": "Los tres poderes del Estado",
+        "oa": "HI06 OA 15",
+        "explicacion": "En el sistema chileno se distinguen funciones ejecutivas, legislativas y judiciales. La separación ayuda a limitar el poder y a establecer controles entre instituciones.",
+        "ejemplo": "El Congreso participa en la elaboración de leyes; los tribunales administran justicia.",
+        "desafio": "Asocia cada poder del Estado con una de sus funciones.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué poder del Estado participa en la elaboración de leyes?",
+          "alternativas": [
+            "El Judicial",
+            "El Escolar",
+            "El Legislativo"
+          ],
+          "correcta": 2,
+          "oa": "HI06 OA 15"
+        }
+      },
+      {
+        "titulo": "La Constitución y la ley fundamental",
+        "oa": "HI06 OA 16",
+        "explicacion": "La Constitución es la norma fundamental del ordenamiento jurídico de Chile. Establece principios de organización del Estado y garantías de derechos.",
+        "ejemplo": "Las normas de menor jerarquía deben respetar la Constitución.",
+        "desafio": "Explica por qué las autoridades también deben respetar la Constitución.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué define la Constitución Política?",
+          "alternativas": [
+            "Principios fundamentales de organización y derechos",
+            "Solo las reglas de un deporte",
+            "El horario de clases"
+          ],
+          "correcta": 0,
+          "oa": "HI06 OA 16"
+        }
+      },
+      {
+        "titulo": "Derechos de las personas",
+        "oa": "HI06 OA 17",
+        "explicacion": "Todas las personas tienen derechos que merecen respeto y protección. Las instituciones y la comunidad deben contribuir a que se ejerzan de manera efectiva.",
+        "ejemplo": "El derecho a la educación implica acceso a oportunidades para aprender en condiciones de respeto.",
+        "desafio": "Da un ejemplo de un derecho y cómo puedes respetarlo en tu escuela.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué principio está relacionado con los derechos humanos?",
+          "alternativas": [
+            "Solo algunas personas tienen derechos",
+            "Todas las personas merecen respeto y dignidad",
+            "Los derechos dependen de las notas escolares"
+          ],
+          "correcta": 1,
+          "oa": "HI06 OA 17"
+        }
+      },
+      {
+        "titulo": "Responsabilidades y participación cívica",
+        "oa": "HI06 OA 18",
+        "explicacion": "El ejercicio de los derechos se relaciona con deberes y responsabilidades. Dialogar, cumplir acuerdos y cuidar espacios comunes favorece la convivencia.",
+        "ejemplo": "Si tenemos derecho a usar la biblioteca, también debemos cuidar sus libros y respetar a quienes estudian.",
+        "desafio": "Propón una acción concreta para mejorar la convivencia en tu curso.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué acción demuestra responsabilidad ciudadana?",
+          "alternativas": [
+            "Dañar materiales comunes",
+            "Impedir que otros opinen",
+            "Respetar acuerdos y cuidar espacios compartidos"
+          ],
+          "correcta": 2,
+          "oa": "HI06 OA 18"
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Historia_u4",
+    "asignatura": "Historia",
+    "nombre": "Unidad 4: Ambientes naturales y regiones de Chile",
+    "orden": 4,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "Ambientes naturales de Chile",
+        "oa": "HI06 OA 12",
+        "explicacion": "Chile presenta ambientes muy diversos, como desértico, costero, mediterráneo, andino y frío lluvioso. Cada uno ofrece oportunidades y desafíos para vivir.",
+        "ejemplo": "En el norte desértico la escasez de agua exige formas especiales de obtener y cuidar este recurso.",
+        "desafio": "Compara dos ambientes chilenos por su clima y vegetación.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué caracteriza al ambiente desértico del norte de Chile?",
+          "alternativas": [
+            "Las lluvias intensas todo el año",
+            "La escasez de precipitaciones",
+            "Los bosques siempre verdes en todas sus zonas"
+          ],
+          "correcta": 1,
+          "oa": "HI06 OA 12"
+        }
+      },
+      {
+        "titulo": "Relieve, clima y vegetación",
+        "oa": "HI06 OA 13",
+        "explicacion": "Para estudiar un territorio se observan el relieve, el clima, las aguas y la vegetación. Estos elementos ayudan a comprender las actividades de su población.",
+        "ejemplo": "En una región con clima lluvioso es común encontrar vegetación adaptada a la humedad.",
+        "desafio": "Describe cómo el clima puede influir en las viviendas o actividades de una comunidad.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué elementos sirven para caracterizar una región?",
+          "alternativas": [
+            "Solo el nombre de su capital",
+            "Solo los colores de su bandera",
+            "Relieve, clima y vegetación"
+          ],
+          "correcta": 2,
+          "oa": "HI06 OA 13"
+        }
+      },
+      {
+        "titulo": "Regiones y diversidad territorial",
+        "oa": "HI06 OA 13",
+        "explicacion": "Las regiones de Chile tienen distintas características naturales y humanas. Conocerlas permite reconocer su diversidad cultural, geográfica y económica.",
+        "ejemplo": "Las características de una zona costera pueden favorecer actividades como la pesca y el turismo.",
+        "desafio": "Investiga una región chilena y escribe una característica natural y una humana.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué actividad suele vincularse al ambiente costero?",
+          "alternativas": [
+            "La pesca",
+            "La minería espacial",
+            "El cultivo en el desierto sin agua"
+          ],
+          "correcta": 0,
+          "oa": "HI06 OA 13"
+        }
+      },
+      {
+        "titulo": "Recursos naturales y uso responsable",
+        "oa": "HI06 OA 13",
+        "explicacion": "Los recursos naturales son elementos del entorno usados por las personas. Su aprovechamiento debe considerar el cuidado ambiental y las necesidades futuras.",
+        "ejemplo": "El agua utilizada en una ciudad puede ahorrarse reparando fugas y evitando su desperdicio.",
+        "desafio": "Propón dos medidas para cuidar un recurso natural de tu región.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué acción ayuda al uso responsable del agua?",
+          "alternativas": [
+            "Dejar llaves abiertas sin uso",
+            "Reparar filtraciones y evitar desperdicios",
+            "Contaminar ríos"
+          ],
+          "correcta": 1,
+          "oa": "HI06 OA 13"
+        }
+      },
+      {
+        "titulo": "Riesgos naturales y prevención",
+        "oa": "HI06 OA 14",
+        "explicacion": "Los ambientes naturales presentan desafíos, como sequías, fuertes lluvias o temperaturas extremas. Conocer el territorio ayuda a prepararse y reducir riesgos.",
+        "ejemplo": "En zonas expuestas a inundaciones es importante conocer rutas de evacuación y avisos oficiales.",
+        "desafio": "Escribe una medida de prevención ante un riesgo frecuente en tu localidad.",
+        "preguntaPractica": {
+          "enunciado": "¿Qué conducta favorece la prevención frente a emergencias?",
+          "alternativas": [
+            "Ignorar siempre las alertas",
+            "Difundir rumores sin verificar",
+            "Conocer rutas y seguir indicaciones oficiales"
+          ],
+          "correcta": 2,
+          "oa": "HI06 OA 14"
+        }
+      }
+    ]
   }
 ]

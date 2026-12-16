@@ -15,11 +15,6 @@ public class ActividadesController {
         this.service = service;
     }
 
-    @GetMapping("/actividades/unidad/{clave}/completa")
-    public Map<String, Boolean> completa(@PathVariable String clave, @RequestParam int totalTemas) {
-        return service.listaParaAutorizar(clave, totalTemas);
-    }
-
     @GetMapping("/actividades/unidad/{clave}")
     public ActividadVista pruebaFinal(@PathVariable String clave) {
         return service.pruebaFinal(clave);

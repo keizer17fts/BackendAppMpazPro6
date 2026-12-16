@@ -16,19 +16,16 @@ public class ContenidoService {
     private final UnidadRepository unidades;
     private final ObjetivoRepository objetivos;
     private final TemaRepository temas;
-    private final cl.mpaz.contenidos.client.ActividadesClient actividades;
     public ContenidoService(
         AsignaturaRepository a,
         UnidadRepository u,
         ObjetivoRepository o,
-        TemaRepository t,
-        cl.mpaz.contenidos.client.ActividadesClient actividades
+        TemaRepository t
     ) {
         asignaturas = a;
         unidades = u;
         objetivos = o;
         temas = t;
-        this.actividades = actividades;
     }
 
     private UnidadVista ver(Unidad u) {
@@ -103,7 +100,6 @@ public class ContenidoService {
         Unidad u = unidades.bloquearPorClave(clave).orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Unidad no encontrada"));
         if ("Autorizado".equals(u.estado))
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Una unidad autorizada solo se puede consultar");
-        if ("Autorizado".equals(estado)) actividades.comprobar(clave, temas.findByUnidadClaveOrderByOrdenAsc(clave).size());
         u.estado = estado;
         return ver(unidades.save(u));
     }

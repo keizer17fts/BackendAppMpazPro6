@@ -435,5 +435,445 @@
         "correcta": 0
       }
     ]
+  },
+  {
+    "clave": "Lenguaje_u1",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué ayuda a explicar las decisiones de un personaje?",
+        "alternativas": [
+          "Solo el número de páginas",
+          "Sus motivaciones y lo que ocurre en la historia",
+          "El tamaño de las letras"
+        ],
+        "correcta": 1,
+        "oa": "LE06 OA 04"
+      },
+      {
+        "enunciado": "¿Qué significa “tenía un corazón de oro”?",
+        "alternativas": [
+          "Que su corazón era de metal",
+          "Que estaba enfermo",
+          "Que era una persona generosa"
+        ],
+        "correcta": 2,
+        "oa": "LE06 OA 04"
+      },
+      {
+        "enunciado": "¿Qué parte presenta habitualmente a los personajes y el ambiente?",
+        "alternativas": [
+          "El inicio del relato",
+          "La bibliografía",
+          "La fecha de publicación"
+        ],
+        "correcta": 0,
+        "oa": "LE06 OA 13"
+      },
+      {
+        "enunciado": "¿Qué estrategia ayuda cuando una parte del texto no se entiende?",
+        "alternativas": [
+          "Saltarse toda la lectura",
+          "Releerla y buscar pistas en el contexto",
+          "Responder sin mirar el texto"
+        ],
+        "correcta": 1,
+        "oa": "LE06 OA 02"
+      },
+      {
+        "enunciado": "En “el camino era angosto y solo pasaba una persona”, ¿qué significa angosto?",
+        "alternativas": [
+          "Muy iluminado",
+          "Peligroso por la lluvia",
+          "Estrecho"
+        ],
+        "correcta": 2,
+        "oa": "LE06 OA 12"
+      }
+    ]
+  },
+  {
+    "clave": "Lenguaje_u4",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué fuente es más confiable para investigar un fenómeno natural?",
+        "alternativas": [
+          "Un mensaje anónimo sin referencias",
+          "Un sitio de una institución científica identificada",
+          "Un rumor sin comprobar"
+        ],
+        "correcta": 1,
+        "oa": "LE06 OA 11"
+      },
+      {
+        "enunciado": "¿Cuál de estas oraciones expresa una opinión?",
+        "alternativas": [
+          "“La clase comienza a las ocho”",
+          "“La biblioteca tiene tres salas”",
+          "“Este es el mejor paisaje de Chile”"
+        ],
+        "correcta": 2,
+        "oa": "LE06 OA 07"
+      },
+      {
+        "enunciado": "¿Qué debe conservar un buen resumen?",
+        "alternativas": [
+          "Las ideas principales del texto",
+          "Todos los detalles menores",
+          "Solo las palabras difíciles"
+        ],
+        "correcta": 0,
+        "oa": "LE06 OA 02"
+      },
+      {
+        "enunciado": "¿Qué conviene hacer antes de escribir un informe?",
+        "alternativas": [
+          "Elegir palabras al azar",
+          "Ordenar las ideas según el propósito",
+          "Copiar el primer sitio encontrado"
+        ],
+        "correcta": 1,
+        "oa": "LE06 OA 17"
+      },
+      {
+        "enunciado": "¿Qué ayuda a comunicar mejor una investigación?",
+        "alternativas": [
+          "Leer muy rápido sin detenerse",
+          "Dar la espalda a la audiencia",
+          "Explicar ideas ordenadas y apoyarlas con imágenes"
+        ],
+        "correcta": 2,
+        "oa": "LE06 OA 29"
+      }
+    ]
+  },
+  {
+    "clave": "Matemática_u1",
+    "preguntas": [
+      {
+        "enunciado": "¿Cuál es un factor de 18?",
+        "alternativas": [
+          "5",
+          "6",
+          "7"
+        ],
+        "correcta": 1,
+        "oa": "MA06 OA 01"
+      },
+      {
+        "enunciado": "Si hay 4 gatos y 2 perros, ¿cuál es la razón gatos:perros?",
+        "alternativas": [
+          "2:4",
+          "4:6",
+          "4:2"
+        ],
+        "correcta": 2,
+        "oa": "MA06 OA 03"
+      },
+      {
+        "enunciado": "¿Cuánto es el 25 % de 100?",
+        "alternativas": [
+          "25",
+          "50",
+          "75"
+        ],
+        "correcta": 0,
+        "oa": "MA06 OA 04"
+      },
+      {
+        "enunciado": "¿Cuál fracción es equivalente a 1/2?",
+        "alternativas": [
+          "1/3",
+          "2/4",
+          "3/5"
+        ],
+        "correcta": 1,
+        "oa": "MA06 OA 05"
+      },
+      {
+        "enunciado": "¿Cuánto es 1,5 × 4?",
+        "alternativas": [
+          "5",
+          "1,9",
+          "6"
+        ],
+        "correcta": 2,
+        "oa": "MA06 OA 07"
+      }
+    ]
+  },
+  {
+    "clave": "Matemática_u2",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué número sigue en 5, 10, 15, 20?",
+        "alternativas": [
+          "21",
+          "30",
+          "25"
+        ],
+        "correcta": 2,
+        "oa": "MA06 OA 09"
+      },
+      {
+        "enunciado": "En una tabla cuya regla es multiplicar por 3, ¿cuál es la salida para 4?",
+        "alternativas": [
+          "12",
+          "7",
+          "1"
+        ],
+        "correcta": 0,
+        "oa": "MA06 OA 09"
+      },
+      {
+        "enunciado": "Si x = 4, ¿cuánto vale x + 6?",
+        "alternativas": [
+          "24",
+          "10",
+          "2"
+        ],
+        "correcta": 1,
+        "oa": "MA06 OA 10"
+      },
+      {
+        "enunciado": "¿Qué valor de x cumple x + 5 = 13?",
+        "alternativas": [
+          "18",
+          "5",
+          "8"
+        ],
+        "correcta": 2,
+        "oa": "MA06 OA 11"
+      },
+      {
+        "enunciado": "¿Cuál valor satisface 3x = 18?",
+        "alternativas": [
+          "6",
+          "9",
+          "15"
+        ],
+        "correcta": 0,
+        "oa": "MA06 OA 11"
+      }
+    ]
+  },
+  {
+    "clave": "Ciencias_u1",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué capa comprende el agua del planeta?",
+        "alternativas": [
+          "La atmósfera",
+          "La hidrósfera",
+          "El núcleo interno"
+        ],
+        "correcta": 1,
+        "oa": "CN06 OA 16"
+      },
+      {
+        "enunciado": "¿Qué componente contribuye a la formación del suelo?",
+        "alternativas": [
+          "Solo aire caliente",
+          "Únicamente plástico",
+          "Fragmentos de roca y materia orgánica"
+        ],
+        "correcta": 2,
+        "oa": "CN06 OA 17"
+      },
+      {
+        "enunciado": "¿Qué ayuda a disminuir la erosión?",
+        "alternativas": [
+          "Conservar la vegetación",
+          "Quitar todas las raíces",
+          "Dejar el suelo siempre descubierto"
+        ],
+        "correcta": 0,
+        "oa": "CN06 OA 18"
+      },
+      {
+        "enunciado": "¿Qué fuente de energía utilizan las plantas en la fotosíntesis?",
+        "alternativas": [
+          "El sonido",
+          "La luz",
+          "La electricidad de un enchufe"
+        ],
+        "correcta": 1,
+        "oa": "CN06 OA 01"
+      },
+      {
+        "enunciado": "¿Qué organismo es productor en la cadena pasto → conejo → zorro?",
+        "alternativas": [
+          "El conejo",
+          "El zorro",
+          "El pasto"
+        ],
+        "correcta": 2,
+        "oa": "CN06 OA 02"
+      }
+    ]
+  },
+  {
+    "clave": "Ciencias_u2",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué estructuras producen óvulos?",
+        "alternativas": [
+          "Los pulmones",
+          "Los riñones",
+          "Los ovarios"
+        ],
+        "correcta": 2,
+        "oa": "CN06 OA 04"
+      },
+      {
+        "enunciado": "¿Qué afirmación sobre la pubertad es correcta?",
+        "alternativas": [
+          "Los cambios ocurren a ritmos diferentes",
+          "Todos cambian exactamente el mismo día",
+          "No hay cambios emocionales"
+        ],
+        "correcta": 0,
+        "oa": "CN06 OA 05"
+      },
+      {
+        "enunciado": "¿Cuál es un hábito de autocuidado saludable?",
+        "alternativas": [
+          "Dejar de dormir varias noches",
+          "Mantener una higiene corporal adecuada",
+          "Compartir objetos de higiene personal"
+        ],
+        "correcta": 1,
+        "oa": "CN06 OA 06"
+      },
+      {
+        "enunciado": "¿Qué beneficio puede aportar la actividad física regular?",
+        "alternativas": [
+          "Eliminar la necesidad de dormir",
+          "Evitar beber agua",
+          "Favorecer el bienestar y la salud"
+        ],
+        "correcta": 2,
+        "oa": "CN06 OA 06"
+      },
+      {
+        "enunciado": "¿Qué decisión ayuda a proteger la salud frente a una sustancia desconocida?",
+        "alternativas": [
+          "Rechazarla y pedir orientación a un adulto de confianza",
+          "Consumirla para averiguar qué hace",
+          "Compartirla con otras personas"
+        ],
+        "correcta": 0,
+        "oa": "CN06 OA 07"
+      }
+    ]
+  },
+  {
+    "clave": "Historia_u1",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué característica corresponde a una república democrática?",
+        "alternativas": [
+          "Que una sola persona concentre todos los poderes",
+          "La elección periódica de representantes",
+          "Que no existan leyes"
+        ],
+        "correcta": 1,
+        "oa": "HI06 OA 15"
+      },
+      {
+        "enunciado": "¿Qué poder del Estado participa en la elaboración de leyes?",
+        "alternativas": [
+          "El Judicial",
+          "El Escolar",
+          "El Legislativo"
+        ],
+        "correcta": 2,
+        "oa": "HI06 OA 15"
+      },
+      {
+        "enunciado": "¿Qué define la Constitución Política?",
+        "alternativas": [
+          "Principios fundamentales de organización y derechos",
+          "Solo las reglas de un deporte",
+          "El horario de clases"
+        ],
+        "correcta": 0,
+        "oa": "HI06 OA 16"
+      },
+      {
+        "enunciado": "¿Qué principio está relacionado con los derechos humanos?",
+        "alternativas": [
+          "Solo algunas personas tienen derechos",
+          "Todas las personas merecen respeto y dignidad",
+          "Los derechos dependen de las notas escolares"
+        ],
+        "correcta": 1,
+        "oa": "HI06 OA 17"
+      },
+      {
+        "enunciado": "¿Qué acción demuestra responsabilidad ciudadana?",
+        "alternativas": [
+          "Dañar materiales comunes",
+          "Impedir que otros opinen",
+          "Respetar acuerdos y cuidar espacios compartidos"
+        ],
+        "correcta": 2,
+        "oa": "HI06 OA 18"
+      }
+    ]
+  },
+  {
+    "clave": "Historia_u4",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué caracteriza al ambiente desértico del norte de Chile?",
+        "alternativas": [
+          "Las lluvias intensas todo el año",
+          "La escasez de precipitaciones",
+          "Los bosques siempre verdes en todas sus zonas"
+        ],
+        "correcta": 1,
+        "oa": "HI06 OA 12"
+      },
+      {
+        "enunciado": "¿Qué elementos sirven para caracterizar una región?",
+        "alternativas": [
+          "Solo el nombre de su capital",
+          "Solo los colores de su bandera",
+          "Relieve, clima y vegetación"
+        ],
+        "correcta": 2,
+        "oa": "HI06 OA 13"
+      },
+      {
+        "enunciado": "¿Qué actividad suele vincularse al ambiente costero?",
+        "alternativas": [
+          "La pesca",
+          "La minería espacial",
+          "El cultivo en el desierto sin agua"
+        ],
+        "correcta": 0,
+        "oa": "HI06 OA 13"
+      },
+      {
+        "enunciado": "¿Qué acción ayuda al uso responsable del agua?",
+        "alternativas": [
+          "Dejar llaves abiertas sin uso",
+          "Reparar filtraciones y evitar desperdicios",
+          "Contaminar ríos"
+        ],
+        "correcta": 1,
+        "oa": "HI06 OA 13"
+      },
+      {
+        "enunciado": "¿Qué conducta favorece la prevención frente a emergencias?",
+        "alternativas": [
+          "Ignorar siempre las alertas",
+          "Difundir rumores sin verificar",
+          "Conocer rutas y seguir indicaciones oficiales"
+        ],
+        "correcta": 2,
+        "oa": "HI06 OA 14"
+      }
+    ]
   }
 ]

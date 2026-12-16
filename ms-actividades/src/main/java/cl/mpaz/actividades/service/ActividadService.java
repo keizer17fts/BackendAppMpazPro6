@@ -63,25 +63,6 @@ public class ActividadService {
     }
 
     @Transactional(readOnly = true)
-    public Map<String, Boolean> listaParaAutorizar(String clave, int totalTemas) {
-        if (totalTemas<1 || totalTemas>100) return Map.of("lista", false);
-        boolean lista = actividades.findByUnidadClave(clave).filter(a -> "PRUEBA_FINAL".equals(a.tipo)).map(this::completa).orElse(false);
-        for (int i = 0; i<totalTemas && lista; i++) {
-            lista = actividades.findByUnidadClave(clavePractica(clave, i)).filter(a -> "PRACTICA_TEMA".equals(a.tipo)).map(this::completa).orElse(false);
-        }
-        return Map.of("lista", lista);
-    }
-
-    private boolean completa(Actividad a) {
-        List<Pregunta> lista = preguntas.findByActividadIdOrderByOrdenAsc(a.id);
-        return!lista.isEmpty() && lista.stream().allMatch(p -> {
-                var opciones = alternativas.findByPreguntaIdOrderByIndiceAsc(p.id);
-                boolean cantidadValida = "PRACTICA_TEMA".equals(a.tipo)?opciones.size() == 4: opciones.size() >= 3 && opciones.size() <= 4;
-                return p.oa != null && !p.oa.isBlank() && cantidadValida && opciones.stream().filter(x -> x.correcta).count() == 1;
-            });
-    }
-
-    @Transactional(readOnly = true)
     public IntentosVista intentos(String clave, String usuario) {
         contenidos.comprobar(clave);
         if (Acceso.estudiante()) Acceso.propio(usuario);
