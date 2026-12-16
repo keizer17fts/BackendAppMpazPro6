@@ -1,0 +1,439 @@
+[
+  {
+    "clave": "Lenguaje",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué significa demostrar empatía?",
+        "alternativas": [
+          "Escuchar y comprender lo que siente otra persona",
+          "Ignorar los problemas de los demás",
+          "Tomar decisiones por nuestros compañeros"
+        ],
+        "oa": "LE06 OA 04",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Qué hacemos para identificar la idea principal de un texto?",
+        "alternativas": [
+          "Leer solo la primera palabra",
+          "Reconocer el mensaje más importante",
+          "Contar las páginas del texto"
+        ],
+        "oa": "LE06 OA 02",
+        "correcta": 1
+      },
+      {
+        "enunciado": "¿Cuál es una forma de cuidar el entorno escolar?",
+        "alternativas": [
+          "Botar basura en el patio",
+          "Dejar las llaves abiertas",
+          "Mantener limpios los espacios compartidos"
+        ],
+        "oa": "LE06 OA 06",
+        "correcta": 2
+      },
+      {
+        "enunciado": "¿Qué conclusión se puede inferir si alguien guarda un paraguas al ver nubes oscuras?",
+        "alternativas": [
+          "Piensa que podría llover",
+          "Sabe que hace mucho calor",
+          "Ha perdido su paraguas"
+        ],
+        "oa": "LE06 OA 06",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Cuál frase presenta una opinión con una razón?",
+        "alternativas": [
+          "La escuela tiene un patio",
+          "Conviene reciclar porque reduce residuos",
+          "Hoy es martes"
+        ],
+        "oa": "LE06 OA 02",
+        "correcta": 1
+      }
+    ]
+  },
+  {
+    "clave": "Lenguaje_extra",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué debemos decidir antes de escribir un texto?",
+        "alternativas": [
+          "Su propósito y destinatario",
+          "Solo el color de las letras",
+          "La cantidad de páginas"
+        ],
+        "oa": "LE06 OA 17",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Cómo se organiza un artículo informativo?",
+        "alternativas": [
+          "Con ideas claras por párrafo",
+          "Con frases sin orden",
+          "Sin identificar fuentes"
+        ],
+        "oa": "LE06 OA 15",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Para qué sirve revisar un texto?",
+        "alternativas": [
+          "Mejorar su claridad",
+          "Eliminar todas las ideas",
+          "Evitar leerlo"
+        ],
+        "oa": "LE06 OA 18",
+        "correcta": 0
+      },
+      {
+        "oa": "LE06 OA 07",
+        "enunciado": "¿Cuál es el propósito de un afiche que invita a ahorrar agua?",
+        "alternativas": [
+          "Convencer a las personas de ahorrar agua",
+          "Contar una novela histórica",
+          "Enseñar una tabla de multiplicar",
+          "Describir una fórmula química"
+        ],
+        "correcta": 0
+      },
+      {
+        "oa": "LE06 OA 16",
+        "enunciado": "¿Qué argumento apoya la opinión de que un personaje fue solidario?",
+        "alternativas": [
+          "Tenía zapatos azules",
+          "Su nombre empieza con S",
+          "La página tenía un número",
+          "Compartió sus materiales con quien los necesitaba"
+        ],
+        "correcta": 3
+      }
+    ]
+  },
+  {
+    "clave": "Matemática",
+    "preguntas": [
+      {
+        "enunciado": "¿Para qué sirve una tabla de datos?",
+        "alternativas": [
+          "Organizar información",
+          "Cambiar los resultados de una encuesta",
+          "Evitar contar respuestas"
+        ],
+        "oa": "MA06 OA 22",
+        "correcta": 0
+      },
+      {
+        "enunciado": "Si una barra representa 12 votos y otra 8, ¿cuál es la diferencia?",
+        "alternativas": [
+          "2 votos",
+          "4 votos",
+          "20 votos"
+        ],
+        "oa": "MA06 OA 24",
+        "correcta": 1
+      },
+      {
+        "enunciado": "¿Qué probabilidad hay de obtener un 3 al lanzar un dado justo de seis caras?",
+        "alternativas": [
+          "1 de 2",
+          "3 de 6",
+          "1 de 6"
+        ],
+        "oa": "MA06 OA 23",
+        "correcta": 2
+      },
+      {
+        "enunciado": "Datos 12, 15, 15 y 21. ¿Qué hojas corresponden al tallo 1?",
+        "alternativas": [
+          "2, 5, 5",
+          "1, 2, 5",
+          "2, 5, 1"
+        ],
+        "oa": "MA06 OA 22",
+        "correcta": 0
+      },
+      {
+        "enunciado": "En un gráfico circular de 40 estudiantes, un sector representa 10. ¿Qué porcentaje es?",
+        "alternativas": [
+          "10 %",
+          "25 %",
+          "40 %"
+        ],
+        "oa": "MA06 OA 24",
+        "correcta": 1
+      }
+    ]
+  },
+  {
+    "clave": "Matemática_extra",
+    "preguntas": [
+      {
+        "enunciado": "¿Cómo se llama un triángulo de lados 5, 5 y 7 cm?",
+        "alternativas": [
+          "Escaleno",
+          "Isósceles",
+          "Equilátero"
+        ],
+        "oa": "MA06 OA 12",
+        "correcta": 1
+      },
+      {
+        "enunciado": "¿Qué clase de ángulo mide 120 grados?",
+        "alternativas": [
+          "Agudo",
+          "Recto",
+          "Obtuso"
+        ],
+        "oa": "MA06 OA 15",
+        "correcta": 2
+      },
+      {
+        "enunciado": "¿Cuál es el volumen de una caja de 4 × 3 × 2 cm?",
+        "alternativas": [
+          "24 cm³",
+          "9 cm³",
+          "14 cm³"
+        ],
+        "oa": "MA06 OA 19",
+        "correcta": 0
+      },
+      {
+        "oa": "MA06 OA 18",
+        "enunciado": "¿Cuál es la superficie total de un cubo de arista 4 cm?",
+        "alternativas": [
+          "64 cm²",
+          "16 cm²",
+          "96 cm²",
+          "24 cm²"
+        ],
+        "correcta": 2
+      },
+      {
+        "oa": "MA06 OA 13",
+        "enunciado": "¿Cuántos cuadrados congruentes tiene una red completa de cubo?",
+        "alternativas": [
+          "4",
+          "8",
+          "12",
+          "6"
+        ],
+        "correcta": 3
+      }
+    ]
+  },
+  {
+    "clave": "Ciencias",
+    "preguntas": [
+      {
+        "enunciado": "¿En qué estado se encuentra un cubo de hielo?",
+        "alternativas": [
+          "Sólido",
+          "Líquido",
+          "Gaseoso"
+        ],
+        "oa": "CN06 OA 12",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Cómo se llama el cambio de sólido a líquido?",
+        "alternativas": [
+          "Condensación",
+          "Fusión",
+          "Solidificación"
+        ],
+        "oa": "CN06 OA 13",
+        "correcta": 1
+      },
+      {
+        "enunciado": "¿Qué proceso forma gotas de agua sobre un vaso frío?",
+        "alternativas": [
+          "Condensación",
+          "Fusión",
+          "Solidificación"
+        ],
+        "oa": "CN06 OA 13",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Qué afirmación sobre la evaporación es correcta?",
+        "alternativas": [
+          "Puede ocurrir antes de hervir",
+          "Solo ocurre a 100 grados en todo lugar",
+          "Es pasar de gas a sólido"
+        ],
+        "oa": "CN06 OA 13",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Qué representa un modelo de partículas en un gas?",
+        "alternativas": [
+          "Partículas fijas en una fila",
+          "Partículas separadas y en movimiento",
+          "Partículas que desaparecen"
+        ],
+        "oa": "CN06 OA 12",
+        "correcta": 1
+      }
+    ]
+  },
+  {
+    "clave": "Ciencias_extra",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué fuente de energía es renovable?",
+        "alternativas": [
+          "Petróleo",
+          "Carbón",
+          "Viento"
+        ],
+        "oa": "CN06 OA 11",
+        "correcta": 2
+      },
+      {
+        "enunciado": "¿Qué transformación ocurre en un ventilador?",
+        "alternativas": [
+          "Electricidad en movimiento",
+          "Agua en roca",
+          "Luz en carbón"
+        ],
+        "oa": "CN06 OA 09",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Qué acción permite usar la energía responsablemente?",
+        "alternativas": [
+          "Dejar luces encendidas",
+          "Apagar luces sin uso",
+          "Abrir el refrigerador por horas"
+        ],
+        "oa": "CN06 OA 11",
+        "correcta": 1
+      },
+      {
+        "oa": "CN06 OA 08",
+        "enunciado": "¿Qué fenómeno permite explicar la energía?",
+        "alternativas": [
+          "Cambios como movimiento y calentamiento",
+          "Solo el color de una palabra",
+          "La cantidad de letras de un nombre",
+          "Únicamente el tamaño de un objeto"
+        ],
+        "correcta": 0
+      }
+    ]
+  },
+  {
+    "clave": "Historia",
+    "preguntas": [
+      {
+        "enunciado": "¿En qué año se formó la Primera Junta de Gobierno en Chile?",
+        "alternativas": [
+          "1810",
+          "1823",
+          "1850"
+        ],
+        "oa": "HI06 OA 02",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Cuál de estas es una etapa de la Independencia de Chile?",
+        "alternativas": [
+          "Colonia tardía",
+          "Patria Vieja",
+          "República actual"
+        ],
+        "oa": "HI06 OA 02",
+        "correcta": 1
+      },
+      {
+        "enunciado": "¿Qué desafío enfrentó Chile tras la Independencia?",
+        "alternativas": [
+          "Organizar las instituciones y leyes del nuevo país",
+          "Dejar de crear instituciones",
+          "Eliminar toda forma de gobierno"
+        ],
+        "oa": "HI06 OA 03",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Qué suceso se relaciona con el inicio de la Patria Nueva?",
+        "alternativas": [
+          "Batalla de Chacabuco en 1817",
+          "Primera Junta en 1810",
+          "Constitución de 1833"
+        ],
+        "oa": "HI06 OA 02",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Qué constitución organizó el gobierno de Chile durante buena parte del siglo XIX?",
+        "alternativas": [
+          "Constitución de 1833",
+          "Constitución de 1980",
+          "Constitución de 1925"
+        ],
+        "oa": "HI06 OA 03",
+        "correcta": 0
+      },
+      {
+        "oa": "HI06 OA 01",
+        "enunciado": "¿Qué acontecimiento europeo influyó en el inicio de la Independencia de Chile?",
+        "alternativas": [
+          "La crisis de la monarquía española en 1808",
+          "La llegada del ferrocarril en Chile",
+          "El terremoto de 1960",
+          "La Primera Guerra Mundial"
+        ],
+        "correcta": 0
+      }
+    ]
+  },
+  {
+    "clave": "Historia_extra",
+    "preguntas": [
+      {
+        "enunciado": "¿Qué recurso impulsó la economía chilena a fines del siglo XIX?",
+        "alternativas": [
+          "Salitre",
+          "Caucho",
+          "Cacao"
+        ],
+        "oa": "HI06 OA 06",
+        "correcta": 0
+      },
+      {
+        "enunciado": "¿Qué cambio amplió la participación democrática?",
+        "alternativas": [
+          "Restringir el voto",
+          "Reconocer el voto femenino",
+          "Cerrar las escuelas"
+        ],
+        "oa": "HI06 OA 07",
+        "correcta": 1
+      },
+      {
+        "enunciado": "¿En qué año comenzó el retorno a un gobierno democrático en Chile?",
+        "alternativas": [
+          "1810",
+          "1973",
+          "1990"
+        ],
+        "oa": "HI06 OA 08",
+        "correcta": 2
+      },
+      {
+        "oa": "HI06 OA 09",
+        "enunciado": "¿Cuál es un ejemplo de continuidad y cambio en la comunicación?",
+        "alternativas": [
+          "Cambiaron los medios, pero sigue la necesidad de comunicarse",
+          "Nadie se comunica en la actualidad",
+          "Los medios nunca cambiaron",
+          "La comunicación solo existió en el siglo XIX"
+        ],
+        "correcta": 0
+      }
+    ]
+  }
+]

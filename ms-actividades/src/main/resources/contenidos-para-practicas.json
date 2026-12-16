@@ -1,0 +1,794 @@
+[
+  {
+    "clave": "Lenguaje",
+    "asignatura": "Lenguaje",
+    "nombre": "Unidad 2: Empatía y entorno",
+    "orden": 2,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "Empatía y personajes",
+        "oa": "LE06 OA 04",
+        "explicacion": "La empatía es intentar comprender lo que otra persona siente y necesita. En los relatos se puede inferir cómo se sienten los personajes observando sus acciones, palabras y decisiones. No basta con decir que un personaje está triste: es importante explicar qué pistas del texto lo demuestran.",
+        "ejemplo": "En un cuento, Ana nota que Tomás está solo en el recreo y lo invita a jugar. Podemos inferir que Ana actúa con empatía porque reconoce una dificultad de Tomás y ofrece compañía.",
+        "desafio": "¿Qué conducta demuestra que un personaje comprende a otro? Busca una acción concreta y explica tu respuesta.",
+        "preguntaPractica": {
+          "oa": "LE06 OA 04",
+          "enunciado": "En un cuento, Ana ve a un compañero solo. ¿Qué acción demuestra empatía?",
+          "alternativas": [
+            "Invitarlo a participar y escuchar cómo se siente",
+            "Ignorarlo",
+            "Reírse de él",
+            "Decidir por él sin escucharlo"
+          ],
+          "correcta": 0
+        }
+      },
+      {
+        "titulo": "Ideas principales de textos narrativos",
+        "oa": "LE06 OA 02",
+        "explicacion": "Para comprender un cuento o relato conviene reconocer quiénes participan, dónde ocurren los hechos, cuál es el problema y cómo cambia la situación. La idea principal resume lo más importante de un texto; los detalles la complementan. Una buena síntesis no repite todas las frases.",
+        "ejemplo": "Relato de ejemplo: una clase encuentra plantas secas en el patio. Se organizan para regarlas y protegerlas del sol. Idea principal: el curso colabora para cuidar las plantas de la escuela.",
+        "desafio": "Resume en una oración la idea central de un relato sobre ayudar a un compañero.",
+        "preguntaPractica": {
+          "oa": "LE06 OA 02",
+          "enunciado": "Un curso cuida plantas secas del patio. ¿Cuál es la idea principal?",
+          "alternativas": [
+            "Las plantas son de color verde",
+            "El curso colabora para cuidar las plantas",
+            "El patio tiene piedras",
+            "Todos los niños tienen cuadernos"
+          ],
+          "correcta": 1
+        }
+      },
+      {
+        "titulo": "Información explícita e inferencias",
+        "oa": "LE06 OA 06",
+        "explicacion": "La información explícita aparece escrita directamente. Una inferencia es una conclusión razonable que obtenemos al unir pistas del texto con lo que ya sabemos. Debemos justificarla y evitar inventar datos.",
+        "ejemplo": "Texto: “Al salir, Martina tomó su paraguas porque el cielo estaba oscuro”. Información explícita: llevó un paraguas. Inferencia: creía que podría llover.",
+        "desafio": "¿Cuál de tus respuestas está escrita en el texto y cuál se deduce de las pistas?",
+        "preguntaPractica": {
+          "oa": "LE06 OA 06",
+          "enunciado": "Martina lleva paraguas porque ve nubes oscuras. ¿Qué se puede inferir?",
+          "alternativas": [
+            "Ya está lloviendo con certeza",
+            "El paraguas es rojo",
+            "Cree que puede llover",
+            "Martina va a la playa"
+          ],
+          "correcta": 2
+        }
+      },
+      {
+        "titulo": "Noticias y cuidado del entorno",
+        "oa": "LE06 OA 06",
+        "explicacion": "Las noticias informan sobre hechos. Para comprenderlas pregunta: qué ocurrió, quién participó, cuándo, dónde y por qué. También distingue hechos verificables de opiniones personales. Al leer sobre el medio ambiente, identifica causas, consecuencias y propuestas.",
+        "ejemplo": "Noticia ficticia: el viernes, un curso reunió 15 bolsas de residuos en una plaza. Hecho: se reunieron 15 bolsas. Opinión: “fue la mejor actividad del año”.",
+        "desafio": "Redacta dos preguntas que te ayudarían a comprender una noticia ambiental.",
+        "preguntaPractica": {
+          "oa": "LE06 OA 06",
+          "enunciado": "Una noticia informa que se recogieron 15 bolsas de basura. ¿Qué es un hecho?",
+          "alternativas": [
+            "Fue la mejor jornada del año",
+            "Todos deberían participar siempre",
+            "La plaza es la más bonita",
+            "Se recogieron 15 bolsas"
+          ],
+          "correcta": 3
+        }
+      },
+      {
+        "titulo": "Opinar con respeto y argumentos",
+        "oa": "LE06 OA 02",
+        "explicacion": "Dar una opinión es expresar un punto de vista. Para fundamentarlo necesitas una razón apoyada en el texto o en un ejemplo pertinente. Es posible estar en desacuerdo sin burlas ni ataques. Escuchar diferentes perspectivas mejora la convivencia.",
+        "ejemplo": "“Creo que debemos cuidar la biblioteca porque todos necesitan libros limpios y disponibles”. La segunda parte es una razón que apoya la opinión.",
+        "desafio": "Formula una opinión respetuosa sobre el cuidado del patio y agrega una razón.",
+        "preguntaPractica": {
+          "oa": "LE06 OA 02",
+          "enunciado": "¿Cuál es una opinión fundamentada?",
+          "alternativas": [
+            "Debemos cuidar la biblioteca porque todos usan sus libros",
+            "La biblioteca es mala y punto",
+            "Me gusta y no explicaré por qué",
+            "Nadie puede pensar distinto"
+          ],
+          "correcta": 0
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Lenguaje_extra",
+    "asignatura": "Lenguaje",
+    "nombre": "Unidad 3: Comunicación y expresión",
+    "orden": 3,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "Propósito y destinatario de un texto",
+        "oa": "LE06 OA 07",
+        "explicacion": "Al leer un texto, identifica quién lo escribió, para quién fue preparado y qué busca lograr: informar, convencer o entretener. Reconocer ese propósito ayuda a interpretar mejor su mensaje.",
+        "ejemplo": "Un afiche para cuidar el agua busca motivar acciones; una noticia sobre sequía busca informar hechos.",
+        "desafio": "Compara un afiche ambiental y una noticia: ¿qué busca cada uno?",
+        "preguntaPractica": {
+          "oa": "LE06 OA 07",
+          "enunciado": "¿Cuál es el propósito de un afiche que invita a ahorrar agua?",
+          "alternativas": [
+            "Convencer a las personas de ahorrar agua",
+            "Contar una novela histórica",
+            "Enseñar una tabla de multiplicar",
+            "Describir una fórmula química"
+          ],
+          "correcta": 0
+        }
+      },
+      {
+        "titulo": "Organizar un texto informativo",
+        "oa": "LE06 OA 15",
+        "explicacion": "Un artículo informativo presenta ideas con claridad. La introducción anuncia el tema, los párrafos desarrollan ideas y el cierre resume lo esencial. También es importante indicar las fuentes utilizadas.",
+        "ejemplo": "Un artículo sobre la fauna chilena puede tener un párrafo sobre hábitat y otro sobre alimentación.",
+        "desafio": "Propón un título y tres subtítulos para un artículo sobre tu escuela.",
+        "preguntaPractica": {
+          "oa": "LE06 OA 15",
+          "enunciado": "¿Qué elemento normalmente presenta el tema de un artículo informativo?",
+          "alternativas": [
+            "Última referencia",
+            "Introducción",
+            "Repetición del título",
+            "Firma del lector"
+          ],
+          "correcta": 1
+        }
+      },
+      {
+        "titulo": "Planificar antes de escribir",
+        "oa": "LE06 OA 17",
+        "explicacion": "Antes de escribir define tu propósito, el destinatario y las ideas principales. Luego organiza un esquema o una lista para decidir el orden de los párrafos.",
+        "ejemplo": "Para escribir una carta al centro de estudiantes, primero define qué quieres solicitar y por qué.",
+        "desafio": "Planifica tres ideas para un texto que proponga mejoras en el patio.",
+        "preguntaPractica": {
+          "oa": "LE06 OA 17",
+          "enunciado": "Antes de redactar una carta, ¿qué conviene hacer?",
+          "alternativas": [
+            "Escribir sin saber a quién va dirigida",
+            "Copiar toda otra carta",
+            "Planificar propósito, destinatario e ideas principales",
+            "Eliminar todas las ideas"
+          ],
+          "correcta": 2
+        }
+      },
+      {
+        "titulo": "Expresar ideas con argumentos",
+        "oa": "LE06 OA 16",
+        "explicacion": "Al comentar una lectura, expresa tu opinión y fundaméntala con información o ejemplos del texto. Diferencia tus impresiones personales de los hechos que el autor presenta.",
+        "ejemplo": "Pienso que el personaje fue solidario porque compartió sus materiales cuando alguien los necesitaba.",
+        "desafio": "Escribe una opinión sobre una lectura y cita una acción que la respalde.",
+        "preguntaPractica": {
+          "oa": "LE06 OA 16",
+          "enunciado": "¿Qué argumento apoya la opinión de que un personaje fue solidario?",
+          "alternativas": [
+            "Tenía zapatos azules",
+            "Su nombre empieza con S",
+            "La página tenía un número",
+            "Compartió sus materiales con quien los necesitaba"
+          ],
+          "correcta": 3
+        }
+      },
+      {
+        "titulo": "Revisar y mejorar lo escrito",
+        "oa": "LE06 OA 18",
+        "explicacion": "Revisar un texto permite corregir errores, agregar ejemplos y mejorar los conectores. Comprueba que las ideas estén en orden y que el vocabulario sea claro para quien leerá.",
+        "ejemplo": "Antes: 'La plaza está sucia'. Después: 'La plaza tiene residuos en los senderos y necesita una jornada de limpieza'.",
+        "desafio": "Reescribe una oración agregando un ejemplo y un conector apropiado.",
+        "preguntaPractica": {
+          "oa": "LE06 OA 18",
+          "enunciado": "¿Qué acción corresponde a revisar un texto?",
+          "alternativas": [
+            "Corregir errores y mejorar los conectores",
+            "Borrar toda la explicación sin leerla",
+            "Cambiar de tema sin razón",
+            "No leer lo que se escribió"
+          ],
+          "correcta": 0
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Matemática",
+    "asignatura": "Matemática",
+    "nombre": "Unidad 4: Datos y probabilidades",
+    "orden": 4,
+    "estado": "Borrador",
+    "temas": [
+      {
+        "titulo": "Recolectar datos y comparar grupos",
+        "oa": "MA06 OA 22",
+        "explicacion": "Una muestra es un grupo de observaciones que usamos para conocer una situación. Para comparar dos grupos debemos utilizar datos del mismo tipo y revisar cantidad, concentración y valores extremos. Los diagramas de puntos ayudan a mostrar cuántas veces aparece cada valor.",
+        "ejemplo": "Grupo A: 2, 3, 3, 4. Grupo B: 1, 3, 4, 4. Ambos tienen cuatro datos, pero en A se repite el 3 y en B se repite el 4.",
+        "desafio": "Ordena los datos de dos equipos y menciona una semejanza y una diferencia.",
+        "preguntaPractica": {
+          "oa": "MA06 OA 22",
+          "enunciado": "Grupo A: 2, 3, 3, 4. Grupo B: 1, 3, 4, 4. ¿Qué valor se repite en A?",
+          "alternativas": [
+            "3",
+            "1",
+            "2",
+            "4"
+          ],
+          "correcta": 0
+        }
+      },
+      {
+        "titulo": "Diagramas de puntos y tallo y hojas",
+        "oa": "MA06 OA 22",
+        "explicacion": "En un diagrama de puntos ponemos un punto por cada dato sobre una recta numérica. En un diagrama de tallo y hojas, el tallo puede representar las decenas y la hoja las unidades. Escribe los datos ordenados para no omitirlos.",
+        "ejemplo": "Datos: 12, 14, 14, 21. Tallo 1: hojas 2, 4, 4. Tallo 2: hoja 1. Así se reconstruyen 12, 14, 14 y 21.",
+        "desafio": "Crea un diagrama de tallo y hojas para 11, 13, 13, 22, 24.",
+        "preguntaPractica": {
+          "oa": "MA06 OA 22",
+          "enunciado": "En un diagrama de tallo y hojas para 11, 13, 13, 22, 24, ¿qué hojas tiene el tallo 1?",
+          "alternativas": [
+            "2, 4",
+            "1, 3, 3",
+            "1, 2, 4",
+            "3, 4, 4"
+          ],
+          "correcta": 1
+        }
+      },
+      {
+        "titulo": "Gráficos de barra doble",
+        "oa": "MA06 OA 24",
+        "explicacion": "Un gráfico de barra doble compara dos series en las mismas categorías. Antes de concluir, observa el título, la escala, los ejes y la leyenda. Para encontrar una diferencia resta los valores correspondientes.",
+        "ejemplo": "Lectura: en lunes, 12 estudiantes leen en casa y 8 en la escuela. La diferencia es de 4 estudiantes.",
+        "desafio": "Si en martes los valores son 15 y 9, ¿cuál es la diferencia?",
+        "preguntaPractica": {
+          "oa": "MA06 OA 24",
+          "enunciado": "Un gráfico de barras dobles tiene valores 15 y 9. ¿Cuál es su diferencia?",
+          "alternativas": [
+            "24",
+            "9",
+            "6",
+            "15"
+          ],
+          "correcta": 2
+        }
+      },
+      {
+        "titulo": "Gráficos circulares",
+        "oa": "MA06 OA 24",
+        "explicacion": "Un gráfico circular representa un total como partes de un círculo. El círculo completo corresponde al 100 %. La mitad representa el 50 %, y un cuarto representa el 25 %. Compara sectores verificando que pertenezcan al mismo total.",
+        "ejemplo": "De 20 votos, 10 corresponden a la opción A. A ocupa la mitad del círculo, equivalente al 50 %.",
+        "desafio": "En una encuesta de 40 personas, 10 eligen una opción. ¿Qué porcentaje representa?",
+        "preguntaPractica": {
+          "oa": "MA06 OA 24",
+          "enunciado": "En un gráfico circular, 10 de 40 votos pertenecen a una opción. ¿Qué porcentaje es?",
+          "alternativas": [
+            "10 %",
+            "40 %",
+            "75 %",
+            "25 %"
+          ],
+          "correcta": 3
+        }
+      },
+      {
+        "titulo": "Experimentos aleatorios",
+        "oa": "MA06 OA 23",
+        "explicacion": "Un experimento aleatorio puede producir distintos resultados, como lanzar una moneda. Repetirlo y registrar frecuencias ayuda a observar tendencias. En pocas repeticiones las cantidades pueden ser desiguales; no está garantizado que salgan exactamente mitad y mitad.",
+        "ejemplo": "En 20 lanzamientos, una moneda podría mostrar 12 caras y 8 sellos. Eso no demuestra que esté alterada: una muestra pequeña puede variar.",
+        "desafio": "Imagina 30 lanzamientos de moneda. ¿Por qué no podemos asegurar 15 caras exactas?",
+        "preguntaPractica": {
+          "oa": "MA06 OA 23",
+          "enunciado": "En un dado justo de seis caras, ¿qué probabilidad hay de obtener un número par?",
+          "alternativas": [
+            "3 de 6",
+            "1 de 6",
+            "6 de 6",
+            "2 de 6"
+          ],
+          "correcta": 0
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Matemática_extra",
+    "asignatura": "Matemática",
+    "nombre": "Unidad 3: Geometría y medición",
+    "orden": 3,
+    "estado": "Borrador",
+    "temas": [
+      {
+        "titulo": "Construir y comparar triángulos",
+        "oa": "MA06 OA 12",
+        "explicacion": "Los triángulos se pueden comparar por sus lados y sus ángulos. Un triángulo equilátero tiene tres lados iguales, uno isósceles al menos dos y uno escaleno tres lados de medidas distintas. También se pueden clasificar por sus ángulos.",
+        "ejemplo": "Un triángulo de lados 5, 5 y 7 cm es isósceles. Para construirlo se necesita una regla y un compás.",
+        "desafio": "¿Cómo clasificarías un triángulo de lados 4, 6 y 7 cm?",
+        "preguntaPractica": {
+          "oa": "MA06 OA 12",
+          "enunciado": "¿Cómo se clasifica un triángulo de lados 4, 6 y 7 cm?",
+          "alternativas": [
+            "Escaleno",
+            "Equilátero",
+            "Isósceles",
+            "Cuadrado"
+          ],
+          "correcta": 0
+        }
+      },
+      {
+        "titulo": "Ángulos y sus medidas",
+        "oa": "MA06 OA 15",
+        "explicacion": "Un ángulo se forma con dos rayos que tienen un origen común. Puede ser agudo (menos de 90°), recto (90°), obtuso (entre 90° y 180°), extendido (180°) o completo (360°). Se puede construir con un transportador.",
+        "ejemplo": "Un ángulo de 120° es obtuso; uno de 45° es agudo.",
+        "desafio": "Dibuja con transportador un ángulo de 60° y uno de 120°.",
+        "preguntaPractica": {
+          "oa": "MA06 OA 15",
+          "enunciado": "¿Qué tipo de ángulo mide 60°?",
+          "alternativas": [
+            "Recto",
+            "Agudo",
+            "Obtuso",
+            "Extendido"
+          ],
+          "correcta": 1
+        }
+      },
+      {
+        "titulo": "Superficie de cubos y prismas",
+        "oa": "MA06 OA 18",
+        "explicacion": "La superficie total de un cubo es la suma de las áreas de sus seis caras. Si cada arista mide a centímetros, cada cara tiene área a por a, y el total es seis veces esa área.",
+        "ejemplo": "Un cubo de arista 3 cm tiene superficie 6 × 3 × 3 = 54 cm².",
+        "desafio": "Calcula la superficie total de un cubo con arista de 4 cm.",
+        "preguntaPractica": {
+          "oa": "MA06 OA 18",
+          "enunciado": "¿Cuál es la superficie total de un cubo de arista 4 cm?",
+          "alternativas": [
+            "64 cm²",
+            "16 cm²",
+            "96 cm²",
+            "24 cm²"
+          ],
+          "correcta": 2
+        }
+      },
+      {
+        "titulo": "Redes o plantillas de cuerpos geométricos",
+        "oa": "MA06 OA 13",
+        "explicacion": "Una red de un cuerpo geométrico muestra sus caras extendidas en un plano. Al calcular el área de cada cara y sumarlas podemos comprender de dónde proviene el área de superficie de un cubo o paralelepípedo.",
+        "ejemplo": "Una red de cubo tiene seis cuadrados congruentes que pueden doblarse para formar el sólido.",
+        "desafio": "Dibuja una red de cubo y señala las seis caras.",
+        "preguntaPractica": {
+          "oa": "MA06 OA 13",
+          "enunciado": "¿Cuántos cuadrados congruentes tiene una red completa de cubo?",
+          "alternativas": [
+            "4",
+            "8",
+            "12",
+            "6"
+          ],
+          "correcta": 3
+        }
+      },
+      {
+        "titulo": "Volumen de cubos y paralelepípedos",
+        "oa": "MA06 OA 19",
+        "explicacion": "El volumen describe el espacio que ocupa un cuerpo. Para un cubo se multiplican las tres dimensiones iguales; para un paralelepípedo rectangular se multiplica largo, ancho y alto. Se expresa en unidades cúbicas.",
+        "ejemplo": "Una caja de 4 cm × 3 cm × 2 cm tiene volumen de 24 cm³.",
+        "desafio": "Calcula el volumen de una caja de 5 cm × 2 cm × 3 cm.",
+        "preguntaPractica": {
+          "oa": "MA06 OA 19",
+          "enunciado": "¿Cuál es el volumen de una caja de 5 × 2 × 3 cm?",
+          "alternativas": [
+            "30 cm³",
+            "10 cm³",
+            "15 cm³",
+            "60 cm³"
+          ],
+          "correcta": 0
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Ciencias",
+    "asignatura": "Ciencias",
+    "nombre": "Unidad 4: Materia y cambios de estado",
+    "orden": 4,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "Materia y partículas",
+        "oa": "CN06 OA 12",
+        "explicacion": "La materia tiene masa y ocupa espacio. Un modelo científico representa la materia como partículas pequeñas en movimiento. Los modelos ayudan a explicar fenómenos, pero no son fotografías de las partículas reales.",
+        "ejemplo": "En un sólido las partículas están muy juntas y vibran cerca de posiciones relativamente fijas.",
+        "desafio": "Explica qué representa un dibujo de puntos muy cercanos entre sí.",
+        "preguntaPractica": {
+          "oa": "CN06 OA 12",
+          "enunciado": "¿Cómo están las partículas de un gas?",
+          "alternativas": [
+            "Separadas y en movimiento",
+            "Fijas, sin movimiento",
+            "Unidas formando una sola partícula",
+            "Siempre inmóviles y ordenadas"
+          ],
+          "correcta": 0
+        }
+      },
+      {
+        "titulo": "Sólidos, líquidos y gases",
+        "oa": "CN06 OA 12",
+        "explicacion": "Los sólidos mantienen forma y volumen relativamente definidos. Los líquidos conservan su volumen, pero adoptan la forma del recipiente. Los gases se expanden hasta ocupar el espacio disponible. En los tres estados hay partículas en movimiento.",
+        "ejemplo": "Un cubo de hielo mantiene su forma; el agua toma la forma del vaso y el aire ocupa el interior de un globo.",
+        "desafio": "Compara qué ocurre al cambiar de recipiente agua líquida y aire.",
+        "preguntaPractica": {
+          "oa": "CN06 OA 12",
+          "enunciado": "¿Qué estado tiene el agua que toma la forma de un vaso conservando su volumen?",
+          "alternativas": [
+            "Sólido",
+            "Líquido",
+            "Gas",
+            "Plasma"
+          ],
+          "correcta": 1
+        }
+      },
+      {
+        "titulo": "Fusión y solidificación",
+        "oa": "CN06 OA 13",
+        "explicacion": "La fusión es el paso de sólido a líquido; la solidificación es el paso de líquido a sólido. Estos cambios se relacionan con la transferencia de energía térmica y no significan que la sustancia desaparezca.",
+        "ejemplo": "El hielo se derrite cuando recibe energía del entorno. El agua puede congelarse cuando pierde energía hacia un ambiente suficientemente frío.",
+        "desafio": "Describe un ejemplo doméstico de fusión y otro de solidificación.",
+        "preguntaPractica": {
+          "oa": "CN06 OA 13",
+          "enunciado": "¿Cómo se llama el cambio de líquido a sólido?",
+          "alternativas": [
+            "Fusión",
+            "Evaporación",
+            "Solidificación",
+            "Condensación"
+          ],
+          "correcta": 2
+        }
+      },
+      {
+        "titulo": "Evaporación, ebullición y condensación",
+        "oa": "CN06 OA 13",
+        "explicacion": "La evaporación puede ocurrir desde la superficie de un líquido, incluso sin hervir. La ebullición sucede en todo el líquido a una temperatura característica que depende de la presión. La condensación es el paso de gas a líquido.",
+        "ejemplo": "La ropa mojada se seca por evaporación. Se forman gotas sobre la cara externa de un vaso frío por condensación del vapor del aire.",
+        "desafio": "Explica por qué aparecen gotas en un vaso frío aunque no esté roto.",
+        "preguntaPractica": {
+          "oa": "CN06 OA 13",
+          "enunciado": "¿Qué cambio forma gotas sobre un vaso frío?",
+          "alternativas": [
+            "Sublimación",
+            "Fusión",
+            "Solidificación",
+            "Condensación"
+          ],
+          "correcta": 3
+        }
+      },
+      {
+        "titulo": "Sublimación y seguridad experimental",
+        "oa": "CN06 OA 13",
+        "explicacion": "La sublimación es el paso directo de sólido a gas, sin pasar por el estado líquido. La investigación científica exige observar, registrar, comparar y respetar normas de seguridad. En este mockup solo se describen experiencias: no realizamos experimentos.",
+        "ejemplo": "El hielo seco pasa de sólido a gas en condiciones habituales; no debe manipularse sin supervisión especializada.",
+        "desafio": "¿Por qué una investigación debe registrar observaciones y seguir instrucciones de seguridad?",
+        "preguntaPractica": {
+          "oa": "CN06 OA 13",
+          "enunciado": "¿Cómo se llama el paso directo de sólido a gas?",
+          "alternativas": [
+            "Sublimación",
+            "Fusión",
+            "Ebullición",
+            "Condensación"
+          ],
+          "correcta": 0
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Ciencias_extra",
+    "asignatura": "Ciencias",
+    "nombre": "Unidad 3: Energía y sus transformaciones",
+    "orden": 3,
+    "estado": "En revisión",
+    "temas": [
+      {
+        "titulo": "¿Qué es la energía?",
+        "oa": "CN06 OA 08",
+        "explicacion": "La energía permite explicar cambios como el movimiento, la iluminación o el calentamiento. Puede transferirse entre cuerpos.",
+        "ejemplo": "Una linterna transforma energía almacenada en la batería en luz y calor.",
+        "desafio": "Identifica un cambio de energía en tu casa.",
+        "preguntaPractica": {
+          "oa": "CN06 OA 08",
+          "enunciado": "¿Qué fenómeno permite explicar la energía?",
+          "alternativas": [
+            "Cambios como movimiento y calentamiento",
+            "Solo el color de una palabra",
+            "La cantidad de letras de un nombre",
+            "Únicamente el tamaño de un objeto"
+          ],
+          "correcta": 0
+        }
+      },
+      {
+        "titulo": "Fuentes de energía renovables",
+        "oa": "CN06 OA 11",
+        "explicacion": "Algunas fuentes como la solar y la eólica se renuevan naturalmente en escalas humanas. Su uso también presenta desafíos.",
+        "ejemplo": "Los paneles solares aprovechan la radiación del Sol para producir electricidad.",
+        "desafio": "Menciona una ventaja y una dificultad de la energía solar.",
+        "preguntaPractica": {
+          "oa": "CN06 OA 11",
+          "enunciado": "¿Cuál es una fuente renovable?",
+          "alternativas": [
+            "Petróleo",
+            "Radiación solar",
+            "Carbón",
+            "Gas natural"
+          ],
+          "correcta": 1
+        }
+      },
+      {
+        "titulo": "Fuentes no renovables",
+        "oa": "CN06 OA 11",
+        "explicacion": "Los combustibles fósiles son recursos que tardan muchísimo tiempo en formarse y se consumen más rápido de lo que se regeneran.",
+        "ejemplo": "El petróleo es una fuente no renovable utilizada como combustible.",
+        "desafio": "¿Por qué conviene reducir el desperdicio de energía?",
+        "preguntaPractica": {
+          "oa": "CN06 OA 11",
+          "enunciado": "¿Por qué el petróleo es una fuente no renovable?",
+          "alternativas": [
+            "Se renueva todos los días",
+            "Proviene directamente de un panel solar",
+            "Se consume más rápido de lo que se regenera",
+            "No se puede usar como fuente de energía"
+          ],
+          "correcta": 2
+        }
+      },
+      {
+        "titulo": "Transformaciones de la energía",
+        "oa": "CN06 OA 09",
+        "explicacion": "La energía puede transformarse de una forma en otra. Las transformaciones ayudan a explicar cómo funcionan los aparatos.",
+        "ejemplo": "Un ventilador transforma energía eléctrica en movimiento y algo de sonido.",
+        "desafio": "Describe la transformación de energía en una tostadora.",
+        "preguntaPractica": {
+          "oa": "CN06 OA 09",
+          "enunciado": "¿Qué transformación ocurre en una tostadora?",
+          "alternativas": [
+            "Energía térmica en luz solar",
+            "Energía química en energía del viento",
+            "Energía sonora en petróleo",
+            "Energía eléctrica en térmica"
+          ],
+          "correcta": 3
+        }
+      },
+      {
+        "titulo": "Uso responsable de la energía",
+        "oa": "CN06 OA 11",
+        "explicacion": "Ahorrar energía es aprovecharla de manera eficiente, evitando usos innecesarios. Es una acción cotidiana de cuidado ambiental.",
+        "ejemplo": "Apagar las luces al salir de un lugar vacío evita consumo innecesario.",
+        "desafio": "Propón tres acciones para ahorrar energía en la escuela.",
+        "preguntaPractica": {
+          "oa": "CN06 OA 11",
+          "enunciado": "¿Qué acción reduce un consumo innecesario de energía?",
+          "alternativas": [
+            "Apagar luces de una sala vacía",
+            "Dejar encendidos los aparatos sin uso",
+            "Abrir el refrigerador por largo tiempo",
+            "Encender todas las luces durante el día"
+          ],
+          "correcta": 0
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Historia",
+    "asignatura": "Historia",
+    "nombre": "Unidad 2: Independencia de Chile",
+    "orden": 2,
+    "estado": "Autorizado",
+    "temas": [
+      {
+        "titulo": "Antecedentes de la Independencia",
+        "oa": "HI06 OA 01",
+        "explicacion": "La independencia de las colonias americanas tuvo múltiples antecedentes. Entre ellos estuvieron las ideas de la Ilustración, cambios económicos, tensiones sociales y la crisis de la monarquía española. No se explica por un único acontecimiento.",
+        "ejemplo": "La invasión napoleónica a España en 1808 provocó una crisis de autoridad que influyó en diversas regiones americanas.",
+        "desafio": "Nombra dos antecedentes distintos y explica cómo pudieron influir en América.",
+        "preguntaPractica": {
+          "oa": "HI06 OA 01",
+          "enunciado": "¿Qué acontecimiento europeo influyó en el inicio de la Independencia de Chile?",
+          "alternativas": [
+            "La crisis de la monarquía española en 1808",
+            "La llegada del ferrocarril en Chile",
+            "El terremoto de 1960",
+            "La Primera Guerra Mundial"
+          ],
+          "correcta": 0
+        }
+      },
+      {
+        "titulo": "Primera Junta y Patria Vieja",
+        "oa": "HI06 OA 02",
+        "explicacion": "La Primera Junta de Gobierno se formó en Santiago el 18 de septiembre de 1810. Fue parte del inicio de un proceso político que después avanzó hacia la independencia. La Patria Vieja incluyó proyectos e instituciones, pero también conflictos.",
+        "ejemplo": "La creación de la Primera Junta en 1810 no significa que la independencia se hubiera consolidado ese mismo día.",
+        "desafio": "¿Por qué es más preciso hablar de un proceso y no de un día único?",
+        "preguntaPractica": {
+          "oa": "HI06 OA 02",
+          "enunciado": "¿En qué año se formó la Primera Junta de Gobierno en Chile?",
+          "alternativas": [
+            "1818",
+            "1810",
+            "1833",
+            "1879"
+          ],
+          "correcta": 1
+        }
+      },
+      {
+        "titulo": "Reconquista y Patria Nueva",
+        "oa": "HI06 OA 02",
+        "explicacion": "Después de la derrota patriota en Rancagua, en 1814 comenzó la etapa conocida como Reconquista. En 1817 la victoria de Chacabuco abrió la Patria Nueva. En 1818 se proclamó la independencia y la batalla de Maipú fue decisiva para consolidarla militarmente.",
+        "ejemplo": "Línea de tiempo básica: 1810 Primera Junta; 1814 Rancagua; 1817 Chacabuco; 1818 independencia y Maipú.",
+        "desafio": "Ordena cronológicamente esos cuatro acontecimientos.",
+        "preguntaPractica": {
+          "oa": "HI06 OA 02",
+          "enunciado": "¿Qué batalla de 1817 se relaciona con el inicio de la Patria Nueva?",
+          "alternativas": [
+            "Rancagua",
+            "Maipú",
+            "Chacabuco",
+            "Yungay"
+          ],
+          "correcta": 2
+        }
+      },
+      {
+        "titulo": "Organizar la nueva República",
+        "oa": "HI06 OA 03",
+        "explicacion": "Después de la independencia surgieron debates sobre cómo organizar el Estado, repartir atribuciones y establecer las instituciones. Los distintos proyectos constitucionales reflejan desacuerdos políticos, no ausencia de organización.",
+        "ejemplo": "Durante la década de 1820 se intentaron diferentes modelos políticos y constitucionales para Chile.",
+        "desafio": "¿Por qué escribir leyes no basta si no se acuerda quién debe aplicarlas?",
+        "preguntaPractica": {
+          "oa": "HI06 OA 03",
+          "enunciado": "¿Qué desafío tuvo Chile al organizar la nueva República?",
+          "alternativas": [
+            "Volver a depender de una colonia sin gobierno",
+            "Eliminar toda forma de organización",
+            "Suspender para siempre la vida política",
+            "Establecer instituciones y leyes"
+          ],
+          "correcta": 3
+        }
+      },
+      {
+        "titulo": "Conservadores, liberales y Constitución de 1833",
+        "oa": "HI06 OA 03",
+        "explicacion": "En los primeros decenios republicanos hubo disputas entre sectores que defendían distintas ideas de gobierno. La Constitución de 1833 configuró un régimen presidencial fuerte y marcó por décadas la organización institucional del país. Las categorías conservador y liberal resumen tendencias y no explican todas las posiciones de cada persona.",
+        "ejemplo": "La Constitución de 1833 fue importante para la estructura política chilena del siglo XIX.",
+        "desafio": "Menciona una decisión que deba establecer una constitución y explica por qué importa.",
+        "preguntaPractica": {
+          "oa": "HI06 OA 03",
+          "enunciado": "¿Qué constitución marcó buena parte del siglo XIX chileno?",
+          "alternativas": [
+            "Constitución de 1833",
+            "Constitución de 1925",
+            "Constitución de 1980",
+            "Constitución de 1812"
+          ],
+          "correcta": 0
+        }
+      }
+    ]
+  },
+  {
+    "clave": "Historia_extra",
+    "asignatura": "Historia",
+    "nombre": "Unidad 3: Chile entre fines del siglo XIX y XX",
+    "orden": 3,
+    "estado": "Autorizado",
+    "temas": [
+      {
+        "titulo": "El salitre y la economía chilena",
+        "oa": "HI06 OA 06",
+        "explicacion": "A fines del siglo XIX y comienzos del XX, la explotación y exportación del salitre tuvo gran importancia para la economía chilena. Generó ingresos que impulsaron obras públicas, pero la riqueza no benefició a todos por igual.",
+        "ejemplo": "Las oficinas salitreras reunían trabajadores y familias en el norte; con los ingresos del salitre se financiaron obras y servicios.",
+        "desafio": "¿Cómo pudo un recurso natural impulsar la economía y al mismo tiempo producir desigualdades?",
+        "preguntaPractica": {
+          "oa": "HI06 OA 06",
+          "enunciado": "¿Qué producto se exportó en gran cantidad desde Chile a fines del siglo XIX?",
+          "alternativas": [
+            "Salitre",
+            "Petróleo",
+            "Café",
+            "Caucho"
+          ],
+          "correcta": 0
+        }
+      },
+      {
+        "titulo": "La cuestión social",
+        "oa": "HI06 OA 06",
+        "explicacion": "El crecimiento de las ciudades y de las actividades industriales hizo visibles problemas como viviendas precarias, largas jornadas laborales y dificultades de salud. A estas condiciones y demandas se les llamó cuestión social.",
+        "ejemplo": "Las organizaciones obreras promovieron mejoras en las condiciones de trabajo y de vida de las familias.",
+        "desafio": "Nombra dos problemas de la cuestión social y explica por qué necesitaban soluciones.",
+        "preguntaPractica": {
+          "oa": "HI06 OA 06",
+          "enunciado": "¿Cuál es un ejemplo de problema de la cuestión social?",
+          "alternativas": [
+            "Exceso de vacaciones pagadas para todos",
+            "Vivienda precaria y largas jornadas laborales",
+            "Desaparición de las ciudades",
+            "Falta total de comercio internacional"
+          ],
+          "correcta": 1
+        }
+      },
+      {
+        "titulo": "Más participación y derechos en el siglo XX",
+        "oa": "HI06 OA 07",
+        "explicacion": "A lo largo del siglo XX se amplió progresivamente la participación política en Chile. Más personas pudieron votar, las mujeres ganaron espacio en la vida pública y se extendieron oportunidades educativas, aunque persistieron desigualdades.",
+        "ejemplo": "El derecho a voto de las mujeres en elecciones presidenciales y parlamentarias fue reconocido en 1949.",
+        "desafio": "Explica por qué ampliar el derecho a voto fortalece la representación democrática.",
+        "preguntaPractica": {
+          "oa": "HI06 OA 07",
+          "enunciado": "¿Qué hecho amplió la participación política en Chile durante el siglo XX?",
+          "alternativas": [
+            "La eliminación de las elecciones",
+            "La prohibición de todas las organizaciones",
+            "El reconocimiento del voto femenino",
+            "La desaparición de las escuelas"
+          ],
+          "correcta": 2
+        }
+      },
+      {
+        "titulo": "Quiebre y recuperación de la democracia",
+        "oa": "HI06 OA 08",
+        "explicacion": "En 1973 se produjo un golpe de Estado que puso fin al gobierno constitucional y dio inicio a una dictadura. Durante ese periodo se produjeron graves violaciones de derechos humanos. El retorno a un gobierno democrático ocurrió en 1990. Estudiar distintas fuentes permite comprender este proceso respetando la dignidad de las personas.",
+        "ejemplo": "Una línea de tiempo puede destacar 1973 (golpe de Estado), 1988 (plebiscito) y 1990 (inicio del gobierno democrático).",
+        "desafio": "¿Por qué es importante resguardar los derechos humanos y las instituciones democráticas?",
+        "preguntaPractica": {
+          "oa": "HI06 OA 08",
+          "enunciado": "¿En qué año comenzó el retorno a un gobierno democrático en Chile?",
+          "alternativas": [
+            "1973",
+            "1833",
+            "1810",
+            "1990"
+          ],
+          "correcta": 3
+        }
+      },
+      {
+        "titulo": "Cambios y continuidades en Chile",
+        "oa": "HI06 OA 09",
+        "explicacion": "Para comprender la historia observamos cambios y continuidades. Algunas instituciones, tecnologías y formas de participar se han transformado; otras costumbres y desafíos permanecen a través del tiempo.",
+        "ejemplo": "Compara la forma de comunicarse de las familias a principios del siglo XX con la actualidad: cambiaron los medios, pero se mantiene la necesidad de comunicarnos.",
+        "desafio": "Menciona un cambio y una continuidad de la sociedad chilena durante el siglo XX.",
+        "preguntaPractica": {
+          "oa": "HI06 OA 09",
+          "enunciado": "¿Cuál es un ejemplo de continuidad y cambio en la comunicación?",
+          "alternativas": [
+            "Cambiaron los medios, pero sigue la necesidad de comunicarse",
+            "Nadie se comunica en la actualidad",
+            "Los medios nunca cambiaron",
+            "La comunicación solo existió en el siglo XIX"
+          ],
+          "correcta": 0
+        }
+      }
+    ]
+  }
+]
